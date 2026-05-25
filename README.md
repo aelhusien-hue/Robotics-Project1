@@ -23,4 +23,4 @@ The simulation generates the X and Y positions of the robotic arm based on rando
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/aelhusien-hue/Robotics-Project1.git
+   git clone https://github.com/aelhusien-hue/Task-1-Abdallah-Salaheldin
